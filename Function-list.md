@@ -1,0 +1,50 @@
+## Internal
+_timer_config()
+timer_run()
+timer_clean_deactivated()
+timer_update_ease_interval_next()
+
+## Basic use
+timer_set()
+timer_destroy()
+timer_check()
+timer_reset()
+
+## Progression
+
+timer_get_raw()
+timer_get_ease()
+timer_get_elapsed()
+timer_get_remaining()
+timer_get_numfinished()
+
+## Properties (time)
+
+timer_get_start()
+timer_get_end()
+timer_get_unit()
+timer_get_framelocked()
+
+timer_set_offset()
+timer_set_shift()
+
+## Properties (functional)
+
+timer_get_active()
+
+timer_get_autodestroy()
+timer_get_repeat()
+timer_get_script()
+
+timer_set_autodestroy()
+timer_set_repeat()
+timer_set_script()
+timer_deactivate()
+
+## Properties (easing)
+
+timer_get_ease_type()
+timer_get_ease_interval()
+
+timer_set_ease_type()
+timer_set_ease_interval()
