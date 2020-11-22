@@ -1,1 +1,1 @@
-Function list
+[Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
