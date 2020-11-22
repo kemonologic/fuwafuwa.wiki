@@ -6,7 +6,7 @@
 
 ## Basic use
 
-* timer_set()
+* timer_create()
 * timer_destroy()
 * timer_check()
 * timer_reset()
