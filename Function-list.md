@@ -34,6 +34,12 @@
 * timer_set_offset()
 * timer_set_shift()
 
+## Easing
+* timer_get_ease_type()
+* timer_set_ease_type()
+* timer_get_ease_interval()
+* timer_set_ease_interval()
+
 ## Active/auto-destroy
 * timer_get_active()
 * timer_deactivate()
@@ -43,9 +49,3 @@
 ## Scripts
 * timer_get_script()
 * timer_set_script()
-
-## Easing
-* timer_get_ease_type()
-* timer_set_ease_type()
-* timer_get_ease_interval()
-* timer_set_ease_interval()
