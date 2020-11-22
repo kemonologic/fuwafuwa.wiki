@@ -7,7 +7,7 @@
 
 ## Basic use
 
-* ```timer_create(time, [unit], [isAutoDestroy])```
+* ```timer_create(time, [unit], [autoDestroy])```
 * ```timer_destroy(timer)```
 * ```timer_check(timer)```
 * ```timer_reset(timer)```
@@ -29,7 +29,7 @@
 
 ## Repeat
 * ```timer_get_repeat(timer)```
-* ```timer_set_repeat(timer, isRepeating)```
+* ```timer_set_repeat(timer, repeat)```
 
 ## Shift
 * ```timer_set_offset(timer, offset)```
