@@ -1,9 +1,9 @@
-## Internal
-* ```_timer_config()```
-* ```timer_run()```
-* ```timer_deactivate()```
-* ```timer_clean_deactivated()```
-* ```timer_update_ease_interval_next()```
+## Initialization & Options
+
+* ```_fuwa_config()```
+* ```fuwa_init()```
+* ```fuwa_cleanup()```
+* ```fuwa_run()```
 
 ## Basic use
 
@@ -49,3 +49,14 @@
 ## Scripts
 * ```timer_get_script(timer)```
 * ```timer_set_script(timer, script)```
+
+## System
+
+* ```fuwa_get_clocktime()```
+* ```fuwa_get_clockframes()```
+
+## Internal
+
+* ```fuwa_clean_deactivated()```
+* ```fuwa_timer_update_ease_interval_next(timer)```
+* ```fuwa_timer_deactivate(timer)```
