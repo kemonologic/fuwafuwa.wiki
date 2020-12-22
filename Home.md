@@ -2,7 +2,7 @@ fuwafuwa is a timer system for GMS2.2.5 designed to be 1. as simple as possible 
 
 ## Features:
 * Simple syntax: Once you've made a timer, just feed it into ```timer_check``` to see if it's gone off. You can create timers in frames, milliseconds, seconds, or the latter two but frame-locked.
-* Lots of ways to modify a timer: You might say, "this timer system is really stupid because i can just do ```alarm[5] = 8```". But with fuwafuwa, you can not only make more than 12 of them, you can check a timer's elapsed time, the time remaining, make it repeat, track how many times it's finished, push it back or forward in time, execute a script when the timer finishes, make it repeat, and more. Wow..... you are convinced now
+* Lots of ways to modify a timer: You might say, "this timer system is really stupid because i can just do ```alarm[5] = 8```". But with fuwafuwa, you can not only make more than 12 timers at a time, you can check a timer's elapsed time, how long it has remaining, make it repeat, track how many times it's repeated, push it back or forward in time, execute a script when the timer finishes, and more. Wow..... you are convinced now
 * Easings and ease downsampling: Set your desired ease type with ```timer_set_ease_type```, then check the timer's normalized progress along the easing function with ```timer_get_ease```! You can also use ```timer_get_raw``` to get a value without the ease function appled if you need it. If you don't like the smooth look, change how often easings are sampled by setting their ease interval with ```timer_set_ease_interval```.
 
 ## Future features:
