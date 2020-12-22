@@ -11,6 +11,5 @@ fuwafuwa includes [these easing functions under BSD license](http://www.davetech
 * **Easings and easing downsampling:** Set your desired ease type with ```timer_set_ease_type```, then check the timer's normalized progress along the easing function with ```timer_get_ease```! You can also use ```timer_get_raw``` to get a value without the ease function appled if you need it. If you don't like the smooth look, change how often the function is sampled by setting the timer's ease interval with ```timer_set_ease_interval```.
 
 ## Future features:
-Automatic timer cleanup
-
-Timer groups
+* Automatic timer cleanup
+* Timer groups
