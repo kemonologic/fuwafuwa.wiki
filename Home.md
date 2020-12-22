@@ -12,4 +12,5 @@ fuwafuwa includes [these easing functions under BSD license](http://www.davetech
 
 ## Future features:
 Automatic timer cleanup
+
 Timer groups
