@@ -23,8 +23,8 @@
 * ```timer_get_raw(timer)```
 * ```timer_get_ease(timer)```
 * ```timer_get_elapsed(timer)```
-* ```timer_get_duration(timer)```
 * ```timer_get_remaining(timer)```
+* ```timer_get_duration(timer)```
 * ```timer_get_numfinished(timer)```
 
 ## Basic properties
