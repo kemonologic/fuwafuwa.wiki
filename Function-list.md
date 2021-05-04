@@ -61,7 +61,7 @@
 ## Scripts
 
 * ```timer_get_script(timer)```
-* ```timer_set_script(timer, script)```
+* ```timer_set_script(timer, script, [scopeInstance])```
 
 ## System
 
