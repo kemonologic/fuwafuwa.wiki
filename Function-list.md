@@ -10,13 +10,20 @@
 * ```timer_create(time, [unit], [autoDestroy])```
 * ```timer_destroy(timer)```
 * ```timer_check(timer)```
-* ```timer_reset(timer)```
 
-## Progression
+## Control
+
+* ```timer_restart(timer)```
+* ```timer_pause(timer)```
+* ```timer_unpause(timer)```
+* ```timer_get_paused(timer)```
+
+## Progress information
 
 * ```timer_get_raw(timer)```
 * ```timer_get_ease(timer)```
 * ```timer_get_elapsed(timer)```
+* ```timer_get_duration(timer)```
 * ```timer_get_remaining(timer)```
 * ```timer_get_numfinished(timer)```
 
@@ -28,25 +35,31 @@
 * ```timer_get_framelocked(timer)```
 
 ## Repeat
+
 * ```timer_get_repeat(timer)```
 * ```timer_set_repeat(timer, repeat)```
 
 ## Shift
+
 * ```timer_set_offset(timer, offset)```
 * ```timer_set_shift(timer, shift)```
+* ```timer_set_duration(timer, duration)```
 
 ## Easing
+
 * ```timer_get_ease_type(timer)```
 * ```timer_set_ease_type(timer, easeType)```
 * ```timer_get_ease_interval(timer)```
 * ```timer_set_ease_interval(timer, interval)```
 
 ## Active/auto-destroy
+
 * ```timer_get_active(timer)```
 * ```timer_get_autodestroy(timer)```
 * ```timer_set_autodestroy(timer, isAutoDestroy)```
 
 ## Scripts
+
 * ```timer_get_script(timer)```
 * ```timer_set_script(timer, script)```
 
