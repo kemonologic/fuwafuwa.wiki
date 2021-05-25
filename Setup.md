@@ -1,7 +1,7 @@
 ## Setup instructions:
 
 1. Choose a controller (this can be a new one or one of your own, but it must always exist/be persistent!)
-2. Add ```fuwa_create()``` to your controller's Create Event
+2. Add ```fuwa_init()``` to your controller's Create Event
 3. Add ```fuwa_cleanup()``` to your controller's Destroy or Clean Up event
 4. Add ```fuwa_run()``` to your controller's Begin Step event.
 5. _(optional)_ In ```_fuwa_config()```, the following settings are available:
