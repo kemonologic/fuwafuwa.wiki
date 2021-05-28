@@ -1,4 +1,4 @@
-`timer_get_unit_string(timer)`
+`timer_get_unit_string(timer, includeFramelock)`
 
 **Returns:** (string) The unit the timer uses, as set in timer_create, as a string.
 
