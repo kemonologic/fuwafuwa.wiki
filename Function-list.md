@@ -30,11 +30,11 @@
 
 ## Basic properties
 
-* ```timer_get_start(timer)```
-* ```timer_get_end(timer)```
-* ```timer_get_unit(timer)```
-* ```timer_get_unit_string(timer)```
-* ```timer_get_framelocked(timer)```
+* [```timer_get_start(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_start)
+* [```timer_get_end(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_end)
+* [```timer_get_unit(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_unit)
+* [```timer_get_unit_string(timer, includeFramelock)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_unit_string)
+* [```timer_get_framelocked(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_framelocked)
 
 ## Repeat
 
