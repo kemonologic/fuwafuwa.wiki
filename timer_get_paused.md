@@ -4,6 +4,6 @@
 
 |Argument |Type    |Name   |Desc   |
 |-------- |----    |----   |-------|
-|0        | map    |timer  | The timer to modify.       |
+|0        | map    |timer  | The timer to check.       |
 
 Returns whether the timer is currently paused.
