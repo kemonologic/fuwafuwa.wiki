@@ -6,4 +6,4 @@
 |-------- |----    |----   |-------|
 |0        | map    |timer  | The timer to check.       |
 
-Returns time remaining until the end of the timer, in the timer's units. 
+Returns the time remaining until the end of the timer, in the timer's units. 
