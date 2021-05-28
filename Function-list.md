@@ -1,9 +1,9 @@
 ## Initialization & Options
 
-* ```_fuwa_config()```
-* ```fuwa_init()```
-* ```fuwa_cleanup()```
-* ```fuwa_run()```
+* [```_fuwa_config()```](https://github.com/kemonologic/fuwafuwa/wiki/_fuwa_config)
+* [```fuwa_init()```](https://github.com/kemonologic/fuwafuwa/wiki/fuwa_init)
+* [```fuwa_cleanup()```](https://github.com/kemonologic/fuwafuwa/wiki/fuwa_cleanup)
+* [```fuwa_run()```](https://github.com/kemonologic/fuwafuwa/wiki/fuwa_run)
 
 ## Basic use
 
