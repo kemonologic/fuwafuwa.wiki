@@ -8,6 +8,7 @@
 ## Basic use
 
 * ```timer_create(time, [unit], [autoDestroy])```
+* ```timer_create_paused(time, [unit], [autoDestroy])```
 * ```timer_destroy(timer)```
 * ```timer_check(timer)```
 
@@ -32,12 +33,15 @@
 * ```timer_get_start(timer)```
 * ```timer_get_end(timer)```
 * ```timer_get_unit(timer)```
+* ```timer_get_unit_string(timer)```
 * ```timer_get_framelocked(timer)```
 
 ## Repeat
 
 * ```timer_get_repeat(timer)```
 * ```timer_set_repeat(timer, repeat)```
+* ```timer_get_pingpong(timer)```
+* ```timer_set_pingpong(timer, pingpongType)```
 
 ## Shift
 
@@ -49,6 +53,7 @@
 
 * ```timer_get_ease_type(timer)```
 * ```timer_set_ease_type(timer, easeType)```
+* ```timer_get_ease_type_string(timer)```
 * ```timer_get_ease_interval(timer)```
 * ```timer_set_ease_interval(timer, interval)```
 
