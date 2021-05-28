@@ -14,19 +14,19 @@
 
 ## Control
 
-* ```timer_restart(timer)```
-* ```timer_pause(timer)```
-* ```timer_unpause(timer)```
-* ```timer_get_paused(timer)```
+* [```timer_restart(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_restart)
+* [```timer_pause(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_pause)
+* [```timer_unpause(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_unpause)
+* [```timer_get_paused(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_paused)
 
 ## Progress information
 
-* ```timer_get_raw(timer)```
-* ```timer_get_ease(timer)```
-* ```timer_get_elapsed(timer)```
-* ```timer_get_remaining(timer)```
-* ```timer_get_duration(timer)```
-* ```timer_get_numfinished(timer)```
+* [```timer_get_raw(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_raw)
+* [```timer_get_ease(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_ease)
+* [```timer_get_elapsed(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_elapsed)
+* [```timer_get_remaining(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_remaining)
+* [```timer_get_duration(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_duration)
+* [```timer_get_numfinished(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_numfinished)
 
 ## Basic properties
 
