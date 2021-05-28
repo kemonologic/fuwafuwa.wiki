@@ -1,6 +1,6 @@
 `timer_get_ease(timer)`
 
-**Returns:** (real) Progression of the timer according to the set easing function
+**Returns:** (real) Progression of the timer (generally 0-1) according to the set easing function
 
 |Argument |Type    |Name   |Desc   |
 |-------- |----    |----   |-------|
