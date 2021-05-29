@@ -51,11 +51,11 @@
 
 ## Easing
 
-* ```timer_get_ease_type(timer)```
-* ```timer_set_ease_type(timer, easeType)```
-* ```timer_get_ease_type_string(timer)```
-* ```timer_get_ease_interval(timer)```
-* ```timer_set_ease_interval(timer, interval)```
+* [```timer_get_ease_type(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_ease_type)
+* [```timer_set_ease_type(timer, easeType)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_ease_type)
+* [```timer_get_ease_type_string(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_ease_type_string)
+* [```timer_get_ease_interval(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_ease_interval)
+* [```timer_set_ease_interval(timer, interval)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_ease_interval)
 
 ## Active/auto-destroy
 
