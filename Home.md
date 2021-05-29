@@ -1,9 +1,9 @@
 fuwafuwa is a timer system for GMS2 designed to be 1. as simple as possible and 2. banish "alarms" to the depths of hell
 
-* [Setup instructions](https://github.com/kemonologic/fuwafuwa/wiki/setup)
-* [Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
+### [Setup instructions](https://github.com/kemonologic/fuwafuwa/wiki/setup)
+### [Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
 
-fuwafuwa includes [these easing functions under BSD license](http://www.davetech.co.uk/gamemakereasingandtweeningfunctions).
+***
 
 ## Features:
 * **Simple syntax:** Once you've made a timer, just feed it into ```timer_check``` to see if it's gone off. You can create timers in frames, milliseconds, seconds, or the latter two but frame-locked.
@@ -13,3 +13,7 @@ fuwafuwa includes [these easing functions under BSD license](http://www.davetech
 ## Future features:
 * Automatic timer cleanup
 * Timer groups
+
+## License
+
+fuwafuwa includes [these easing functions under BSD license](http://www.davetech.co.uk/gamemakereasingandtweeningfunctions).
