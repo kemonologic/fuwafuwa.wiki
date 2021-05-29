@@ -4,7 +4,7 @@
 
 |Argument |Type    |Name   |Desc   |
 |-------- |----    |----   |-------|
-|0        | map    |timer  | The timer to check.       |
+|0        | map    |timer  | The timer to modify.       |
 |1        | enum   |easeType  | Desired easetype for the timer.       |
 
 Sets the ease function used for the timer when [timer_get_ease](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_ease) is called. 
