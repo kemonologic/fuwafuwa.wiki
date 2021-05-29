@@ -7,9 +7,9 @@
 
 ## Basic use
 
-* ```timer_create(time, [unit], [autoDestroy])```
-* ```timer_create_paused(time, [unit], [autoDestroy])```
-* ```timer_destroy(timer)```
+* [```timer_create(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create)
+* [```timer_create_paused(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create_paused)
+* [```timer_destroy(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy)
 * [```timer_check(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check)
 
 ## Control
