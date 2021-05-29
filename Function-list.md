@@ -10,7 +10,7 @@
 * ```timer_create(time, [unit], [autoDestroy])```
 * ```timer_create_paused(time, [unit], [autoDestroy])```
 * ```timer_destroy(timer)```
-* ```timer_check(timer)```
+* [```timer_check(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check)
 
 ## Control
 
