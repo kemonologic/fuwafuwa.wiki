@@ -43,7 +43,7 @@
 * [```timer_get_pingpong(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_pingpong)
 * [```timer_set_pingpong(timer, pingpongType)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_pingpong)
 
-## Shift
+## Time-shift
 
 * ```timer_set_offset(timer, offset)```
 * ```timer_set_shift(timer, shift)```
