@@ -45,9 +45,9 @@
 
 ## Time-shift
 
-* ```timer_set_offset(timer, offset)```
-* ```timer_set_shift(timer, shift)```
-* ```timer_set_duration(timer, duration)```
+* [```timer_set_offset(timer, offset)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_offset)
+* [```timer_set_shift(timer, shift)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_shift)
+* [```timer_set_duration(timer, duration)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_duration)
 
 ## Easing
 
