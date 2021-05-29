@@ -6,4 +6,4 @@
 |-------- |----    |----   |-------|
 |0        | map    |timer  | The timer to check.       |
 
-Returns the unit (using the `time` enum) the timer uses, as was set in timer_create. For a list of these units, refer to [`timer_create's page](https://github.com/kemonologic/fuwafuwa/wiki/timer_create).
+Returns the unit (using the `time` enum) the timer uses, as was set in timer_create. For a list of these units, refer to [`timer_create`](https://github.com/kemonologic/fuwafuwa/wiki/timer_create)'s page
