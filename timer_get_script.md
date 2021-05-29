@@ -1,6 +1,6 @@
 `timer_get_script(timer)`
 
-**Returns:** (real) Index of the script assigned to the timer, or `undefined` if no script was assigned.
+**Returns:** (script) Index of the script assigned to the timer, or `undefined` if no script was assigned.
 
 |Argument |Type    |Name   |Desc   |
 |-------- |----    |----   |-------|
