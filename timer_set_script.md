@@ -10,6 +10,6 @@
 
 Sets a script to be automatically run once at timer completion. 
 
-By default, the script will be run under the scope of the instance that created the timer, but if you'd prefer another instance to run it (for example, if the timer instance is being destroyed), you can pass an instance ID into `scopeInstance` to run the script under that instance's scope instead (as long as the instance still exists when the timer is completed). 
+By default, the script will be run under the scope of the instance that created the timer, but if you'd prefer another instance to run it (for example, if the timer instance is being destroyed), you can pass an instance ID into `scopeInstance` to run the script under that instance's scope instead as long as it still exists when the timer is completed. 
 
 This also works with repeating timers - in that case, the script will be run on the same step the timer is restarted.
