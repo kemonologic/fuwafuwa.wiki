@@ -38,10 +38,10 @@
 
 ## Repeat
 
-* ```timer_get_repeat(timer)```
-* ```timer_set_repeat(timer, repeat)```
-* ```timer_get_pingpong(timer)```
-* ```timer_set_pingpong(timer, pingpongType)```
+* [```timer_get_repeat(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_repeat)
+* [```timer_set_repeat(timer, repeat)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_repeat)
+* [```timer_get_pingpong(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_pingpong)
+* [```timer_set_pingpong(timer, pingpongType)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_pingpong)
 
 ## Shift
 
