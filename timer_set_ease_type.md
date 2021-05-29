@@ -14,7 +14,7 @@ The following functions are available - please refer to [easings.net](https://ea
 |enum     |Notes
 |-------- |----|
 |easetype.none|Ease value will not be updated.
-|easetype.linear|Identical to the value returned by [timer_get_raw](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_raw) (no ease function is applied)
+|easetype.linear|Identical to the value returned by [timer_get_raw](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_raw)
 |easetype.percent|Returns 0-100 (raw * 100) - not a real easing function!
 |easetype.easeInQuad|
 |easetype.easeOutQuad|
