@@ -68,6 +68,8 @@
 * ```timer_get_script(timer)```
 * ```timer_set_script(timer, script, [scopeInstance])```
 
+***
+
 ## System
 
 * ```fuwa_get_clocktime()```
