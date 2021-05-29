@@ -1,0 +1,46 @@
+`timer_set_ease_type(timer)`
+
+**Returns:** (none)
+
+|Argument |Type    |Name   |Desc   |
+|-------- |----    |----   |-------|
+|0        | map    |timer  | The timer to check.       |
+|1        | enum   |easeType  | Desired easetype for the timer.       |
+
+Sets the ease function used for the timer. The following functions are available - please refer to [easings.net](https://easings.net) for a visual of how each one works.
+
+|enum     |Notes
+|-------- |----|
+|easetype.none|
+|easetype.linear|Functionally same as "none" - use if explicitness is necessary
+|easetype.percent|Returns 0-100 (raw * 100) - not a real easing function!
+|easetype.easeInQuad|
+|easetype.easeOutQuad|
+|easetype.easeInOutQuad|
+|easetype.easeInCubic|
+|easetype.easeOutCubic|
+|easetype.easeInOutCubic|
+|easetype.easeInQuart|
+|easetype.easeOutQuart|
+|easetype.easeInOutQuart|
+|easetype.easeInQuint|
+|easetype.easeOutQuint|
+|easetype.easeInOutQuint|
+|easetype.easeInSine|
+|easetype.easeOutSine|
+|easetype.easeInOutSine|
+|easetype.easeInCirc|
+|easetype.easeOutCirc|
+|easetype.easeInOutCirc|
+|easetype.easeInExpo|
+|easetype.easeOutExpo|
+|easetype.easeInOutExpo|
+|easetype.easeInElastic|
+|easetype.easeOutElastic|
+|easetype.easeInOutElastic|
+|easetype.easeInBack|
+|easetype.easeOutBack|
+|easetype.easeInOutBack|
+|easetype.easeInBounce|
+|easetype.easeOutBounce|
+|easetype.easeInOutBounce|
