@@ -11,7 +11,7 @@ fuwafuwa was created to be a simple timer system that could be as easy to use as
         show_debug_message("Wow! The power of science is amazing!");
     }
 
-This will print a message after 1000 milliseconds have passed (1 second) in real-time. 
+This will print a message after 1000 milliseconds (1 second) have passed in real-time. 
 
 
 ***
