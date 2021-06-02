@@ -1,7 +1,7 @@
 fuwafuwa is a timer system for GMS2 designed to be 1. as simple to use as possible and 2. banish "alarms" to the depths of hell
 
 ## [Setup instructions](https://github.com/kemonologic/fuwafuwa/wiki/setup)
-## [Tutorial - basic use](https://github.com/kemonologic/fuwafuwa/wiki/Basic-use-example)
+## [Tutorial - basic use](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-basic-use)
 ## [Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
 
 ***
