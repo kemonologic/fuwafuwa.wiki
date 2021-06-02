@@ -3,7 +3,7 @@ fuwafuwa was created to be a simple timer system that could be as easy to use as
 
 ### Create event
 
-    myTimer = timer_create(1000)
+    myTimer = timer_create(1000);
 
 ### Step event
 
@@ -20,7 +20,7 @@ You can also specify a unit instead of the default milliseconds, to make things 
 
 ### Create event
 
-    myTimer = timer_create(1,time.s)
+    myTimer = timer_create(1,time.s);
 
 Other units are available, such as framelocked units (that run in terms of game time rather than real-world time). See the entry for [`timer_create`](https://github.com/kemonologic/fuwafuwa/wiki/timer_create) for more information.
 
@@ -29,7 +29,7 @@ Other units are available, such as framelocked units (that run in terms of game 
 
 By default (this may change), fuwafuwa automatically destroys timers belonging to instances that no longer exist: this is called **autodestroy**. There is an extremely slight performance penalty when an instance has created at least one timer that has **autodestroy** enabled. 
 
-If you'd prefer not to use this feature for a particular timer, simply set the last argument of `timer_create` to `false`, and then destroy your timer yourself in the Cleanup or Destroy event of your object. 
+If you'd prefer not to use this feature for a particular timer, simply set the last argument of `timer_create` to `false`, and then destroy the timer yourself in the Cleanup or Destroy event of your object. 
 
 ### Create event
 
@@ -37,4 +37,5 @@ If you'd prefer not to use this feature for a particular timer, simply set the l
 
 ### Destroy/Cleanup event
 
-    timer_destroy(myTimer)
+    timer_destroy(myTimer);
+    myTimer = undefined;
