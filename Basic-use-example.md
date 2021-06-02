@@ -27,7 +27,9 @@ Other units are available, such as framelocked units (that run in terms of game 
 ***
 # Autodestroy
 
-By default (this may change), fuwafuwa automatically destroys timers belonging to instances that no longer exist: this is called **autodestroy**. There is a slight performance penalty when an instance has made a timer that has **autodestroy** enabled. If you'd prefer not to use this feature, simply set the last argument of `timer_create` to `false`, and then destroy your timer yourself in the Cleanup or Destroy event of your object. 
+By default (this may change), fuwafuwa automatically destroys timers belonging to instances that no longer exist: this is called **autodestroy**. There is an extremely slight performance penalty when an instance has created at least one timer that has **autodestroy** enabled. 
+
+If you'd prefer not to use this feature for a particular timer, simply set the last argument of `timer_create` to `false`, and then destroy your timer yourself in the Cleanup or Destroy event of your object. 
 
 ### Create event
 
