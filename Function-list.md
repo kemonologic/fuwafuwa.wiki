@@ -75,9 +75,3 @@
 
 * ```fuwa_get_clocktime()```
 * ```fuwa_get_clockframes()```
-
-## Internal
-
-* ```fuwa_clean_deactivated()```
-* ```fuwa_timer_update_ease_interval_next(timer)```
-* ```fuwa_timer_deactivate(timer)```
