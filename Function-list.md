@@ -43,6 +43,13 @@
 * [```timer_get_pingpong(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_pingpong)
 * [```timer_set_pingpong(timer, pingpongType)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_pingpong)
 
+## Timer sequences
+
+* [```timer_check_sequence(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check_sequence)
+* [```timer_get_sequence_size(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_size)
+* [```timer_get_sequence_duration(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_duration)
+* [```timer_get_sequence_duration_atpos(timer, nodeIndex)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_duration)
+
 ## Time-shift
 
 * [```timer_set_offset(timer, offset)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_offset)
