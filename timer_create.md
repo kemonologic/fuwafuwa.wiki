@@ -41,5 +41,7 @@ A note on terminology: "framelocked" means that a unit is based on game time (FP
 
 ### `autoDestroy`
 
-`autoDestroy` will set the timer to be automatically destroyed once the instance that created the timer is destroyed. This is especially useful for cases in which you have a variable or large number of timers to set., but it is _slightly_ faster to manually destroy timers with [`timer_destroy`](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy) instead. Also, once an instance has created at least one `autoDestroy` timer, additional `autoDestroy` timers has no performance penalty, so feel free to set as many as you'd like.
+`autoDestroy` will set the timer to be automatically destroyed once the instance that created the timer is destroyed. 
+
+This is especially useful for cases in which you have a variable or large number of timers to set., but it is _slightly_ faster to manually destroy timers with [`timer_destroy`](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy) instead. Also, once an instance has created at least one `autoDestroy` timer, additional `autoDestroy` timers has no performance penalty, so feel free to set as many as you'd like.
 
