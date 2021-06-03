@@ -19,7 +19,7 @@ This is simply how long to set the timer for, and if `unit` isn't specified, mil
 
 `time` can also be an array. Using an array will create a timer sequence - the timer will be set to the first value of 500ms, and when it repeats or is restarted after the first 500ms timer is completed, the duration will be automatically set to 1000ms.
 
-   var _myTimer = timer_create([500,1000]);
+    var _myTimer = timer_create([500,1000]);
 
 ### Units 
 
