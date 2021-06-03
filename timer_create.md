@@ -23,7 +23,7 @@ This is simply how long to set the timer for, and if `unit` isn't specified, mil
 
 ### `unit`
 
- By default, the timer will use milliseconds (`time.ms`) as the unit, but it's suggested to pass in one of the units shown in the table below. All functions on the timer will always use the unit specified here: for example, running [`timer_get_duration`](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_duration) on a timer created with `time` set to `5` and `unit` set to `time.s` will return `5`.
+All functions on the timer will always use the unit specified here: for example, running [`timer_get_duration`](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_duration) on a timer created with `time` set to `5` and `unit` set to `time.s` will return `5`.
 
 A note on terminology: "framelocked" means that a unit is based on game time (FPS) rather than real-world time. You can see a demonstration of this by setting the test project to various units and then dragging the window around. A framelocked unit will resume the timer at the same place it stopped because the game wasn't running, where a non-framelocked unit will skip ahead because time passed while the game was stopped. 
 
