@@ -21,6 +21,8 @@ This is simply how long to set the timer for, and if `unit` isn't specified, mil
 
     var _myTimer = timer_create([500,1000]);
 
+***
+
 ### `unit`
 
 Sets the timer unit. All functions on the timer will always use the unit specified here: for example, running [`timer_get_duration`](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_duration) on a timer created with `time` set to `5` and `unit` set to `time.s` will return `5`.
@@ -34,6 +36,8 @@ A note on terminology: "framelocked" means that a unit is based on game time (FP
 |`time.s`         |seconds      |
 |`time.msframes`  |milliseconds (framelocked)      |
 |`time.sframes`   |seconds (framelocked)      |
+
+***
 
 ### `autoDestroy`
 
