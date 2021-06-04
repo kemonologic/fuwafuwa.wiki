@@ -3,12 +3,11 @@ fuwafuwa is a timer system for GMS2 designed to be 1. as simple to use as possib
 fuwafuwa was made for GMS 2.2.5, but works in 2.3.0 as well. If you run into problems in 2.3.0, please re=import the library and try again, as the importer seems to break and wipe functions occasionally.
 
 ## [Setup instructions](https://github.com/kemonologic/fuwafuwa/wiki/setup)
+## [Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
+
 ## [Tutorial: Basic use](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-basic-use)
 ## [Tutorial: Repeat & timer sequences](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-repeat-&-timer-sequences)
 ## [Tutorial: progress values, easings, pingpong](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-progress-values,-easings,-ping-pong)
-
-## [Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
-
 ***
 
 ## Features:
