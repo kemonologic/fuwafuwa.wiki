@@ -35,7 +35,7 @@ If you'd prefer not to use this feature for a particular timer, simply set the l
 
 ### Create event
 
-    myTimer = timer_create(1000,false);
+    myTimer = timer_create(1000,time.ms,false);
 
 ### Destroy/Cleanup event
 
