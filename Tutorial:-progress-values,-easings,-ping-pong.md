@@ -30,4 +30,4 @@ Linear motion tends to look unnatural. By setting an easing function and using `
     draw_set_color(c_blue);
     draw_rectangle(room_height / 2, 0, _progressEased * room_width, room_height, false); 
 
-This will cover half the screen with a red rectangle (using the raw value of the timer), and half the screen with a blue rectangle (using the ease value of the timer).
+This will cover half the screen with a red rectangle (using the raw value of the timer), and half the screen with a blue rectangle (using the ease value of the timer) using the easing function [easeInOutCirc](https://easings.net/#easeInOutCirc).
