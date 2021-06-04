@@ -20,7 +20,7 @@ Linear motion tends to look unnatural. By setting an easing function and using `
 
 ### Create event
     myTimer = timer_create(1000); // Sets the timer to 1000 milliseconds.
-    timer_set_ease_type(testTimer, easetype.easeInOutCirc);
+    timer_set_ease_type(myTimer, easetype.easeInOutCirc);
 
 ### Draw event
     var _progress = timer_get_raw(myTimer);
