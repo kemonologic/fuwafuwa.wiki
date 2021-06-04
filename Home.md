@@ -8,7 +8,7 @@ fuwafuwa was made for GMS 2.2.5, but works in 2.3.0 as well. If you run into pro
 
 ***
 
-## Tutorials:
+## Tutorials
 
 [Tutorial: Basic use](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-basic-use)
 
@@ -18,7 +18,7 @@ fuwafuwa was made for GMS 2.2.5, but works in 2.3.0 as well. If you run into pro
 
 ***
 
-## Features:
+## Features
 * **Simple syntax:** Once you've [created a timer](https://github.com/kemonologic/fuwafuwa/wiki/timer_create), just pass it to [```timer_check```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check) in your Step event to see if it's gone off. You can create timers in frames, milliseconds, seconds, or the latter two but frame-locked.
 * **Pausing and unpausing timers:** Timers can be [paused](https://github.com/kemonologic/fuwafuwa/wiki/timer_pause), [unpaused](https://github.com/kemonologic/fuwafuwa/wiki/timer_unpause), or [restarted](https://github.com/kemonologic/fuwafuwa/wiki/timer_restart) at any time. You can also [create paused timers ](https://github.com/kemonologic/fuwafuwa/wiki/timer_create_paused) in advance and unpause them later when you need them.
 * **Repeating and sequential timers:** Timers can be [set to repeat](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_repeat), either with a single time (e.g. repeat every 5 seconds) or a sequence of time values (e.g. set a timer for 5 seconds, followed by one for 10 seconds). This functionality seamlessly integrates with `timer_check`. You can [check whether the current sequence has completed](https://github.com/kemonologic/fuwafuwa/wiki/timer_check_sequence), and [append additional nodes](https://github.com/kemonologic/fuwafuwa/wiki/timer_append) to the timer sequence.
