@@ -1,6 +1,6 @@
 # Progress values
 
-## Raw (normalized) progress values
+## Raw (normalized) values
 
 By using `timer_get_raw`, you can get the progress of a timer as a value from 0 - 1 (normalized). 
 
