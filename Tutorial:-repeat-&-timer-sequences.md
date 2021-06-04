@@ -1,4 +1,4 @@
-# Difference and Repetition
+# Difference and repetition
 
 ## Repeating timers
 
