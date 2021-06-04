@@ -8,8 +8,11 @@ fuwafuwa is a timer system for GMS2 designed to be 1. as simple to use as possib
 
 ## Features:
 * **Simple syntax:** Once you've made a timer, just feed it into ```timer_check``` to see if it's gone off. You can create timers in frames, milliseconds, seconds, or the latter two but frame-locked.
-* **Lots of ways to modify a timer:** You might say, _this timer system is really stupid because i can just do ```alarm[5] = 8```_. But with fuwafuwa, you can not only make more than 12 timers at a time, you can check a timer's elapsed time, how long it has remaining, pause and unpause it, make it repeat, track how many times it's repeated, push it back or forward in time, execute a script when the timer finishes, and more. Wow..... you are convinced now
+* **Pausing and unpausing timers:** Timers can be paused or unpaused at any time. You can also create paused timers and unpause them later when you need them.
+* **Repeating and sequential timers:** Timers can be set to repeat, either with a single time (e.g. repeat every 5 seconds) or a sequence of time values (e.g. set a timer for 5 seconds, then set a timer for 10 seconds). This functionality seamlessly integrates with `timer_check`. Additionally, `timer_check_sequence` can be used to see if an entire timer sequence has completed, and additional timers in the sequence (called nodes) can be added at any time with `timer_append`.
+* **Ping-pong support:** Timers can invert their values every time they repeat or restart, with the use of `timer_set_pingpong`.
 * **Easings and easing downsampling:** Set your desired ease type with ```timer_set_ease_type```, then check the timer's normalized progress along the easing function with ```timer_get_ease```! You can also use ```timer_get_raw``` to get a value without the ease function appled if you need it. If you don't like the smooth look, change how often the function is sampled by setting the timer's ease interval with ```timer_set_ease_interval```.
+* **Script support:** Timers can run a script on completion in any instance scope.
 
 ## License
 
