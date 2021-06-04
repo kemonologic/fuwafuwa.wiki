@@ -34,7 +34,9 @@ This will cover half the screen with a red rectangle (using the raw value of the
 
 # Pingpong values
 
-Timers can have a pingpong type, which when set inverts the value every time the timer completes (generally used when a timer is set to repeat). This is useful for symmetrical animations, etc, where you want something to move forward and then back. When a ping-pong type is set, it applies to both `timer_get_ease` and `timer_get_raw`, but both functions have an optional argument to bypass it and give you the original value.
+Timers can have a pingpong type, which when set inverts the value every time the timer completes (generally used when a timer is set to repeat). This is useful for symmetrical animations, etc, where you want something to move forward and then back. 
+
+When a ping-pong type is set, it applies to both `timer_get_ease` and `timer_get_raw`, but both functions have an optional argument to bypass it and give you the original value.
 
 ### Create event
 
