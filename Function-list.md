@@ -10,7 +10,7 @@
 * [```timer_create(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create)
 * [```timer_create_paused(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create_paused)
 * [```timer_destroy(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy)
-* [```timer_check(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check)
+* [```timer_check(timer,[nodePos])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check)
 
 ## Control
 
@@ -47,6 +47,7 @@
 
 * [```timer_check_sequence(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check_sequence)
 * [```timer_get_sequence_size(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_size)
+* [```timer_get_sequence_curpos(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_curpos)
 * [```timer_get_sequence_duration(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_duration)
 * [```timer_get_sequence_duration_atpos(timer, nodePos)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_sequence_duration)
 
