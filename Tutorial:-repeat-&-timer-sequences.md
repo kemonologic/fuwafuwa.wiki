@@ -19,7 +19,7 @@ This will print a message every 1000 milliseconds (1 second) that passes in real
 
 ## Timer sequences
 
-When you create a timer with a single time value (we'll use 1000 milliseconds, from the previous example) and set it to repeat, it will always repeat every 1000 milliseconds. This is because you've created a timer with a single *node*. But what if next time the timer repeats, you want to set it to a different duration (say, 500 milliseconds?) You do it by adding another node:
+When you create a timer with a single time value (we'll use 1000 milliseconds, from the previous example) and set it to repeat, it will always repeat every 1000 milliseconds. This is because you've created a timer with a single *node*. But what if next time the timer repeats, you want to set it to a different duration (say, 500 milliseconds) ? You do it by adding another node:
 
 ### Create event
 
