@@ -13,4 +13,4 @@ By setting this value higher or lower, you change how many times the ease functi
 
 This function is generally used when smooth motion, fades, etc look a little too smooth for what you're trying to accomplish. It was added specifically when this was necessary to achieve the [stunning dialogue-fading effects seen in this cutscene](https://www.youtube.com/watch?v=axLR7edWREw]), winning several awards at the Eastern Los Angeles Independent Gaming Festival. 
 
-Note: how this function works will likely change in future updates to allow passing in a fixed interval and unit, rather than the number of times the ease function is updated. Instructions for upgrading will be in the release notes or be accommodated in the function.
+Note that how this function works will likely change in future updates to allow passing in a fixed interval & unit, rather than only specifying the number of times the ease function is updated. Instructions for upgrading will be in the release notes or be accommodated in the function.
