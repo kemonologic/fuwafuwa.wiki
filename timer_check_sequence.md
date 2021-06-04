@@ -6,9 +6,7 @@
 |-------- |----    |----   |-------|
 |0        | map    |timer  | The timer to check.       |
 
-Returns whether or not the timer sequence has completed or not.
-
-This will fire for one frame every time a sequence is completed. 
+Returns whether or not the timer sequence completed this frame.
 
 A timer sequence is considered completed on the frame the last node is completed (e.g. `timer_check` would also return `true` that frame). 
 
