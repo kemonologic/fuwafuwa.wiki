@@ -32,9 +32,9 @@ Linear motion tends to look unnatural. By setting an easing function and using `
 
 This will cover half the screen with a red rectangle (using the raw value of the timer), and half the screen with a blue rectangle (using the ease value of the timer) using the easing function [`easeInOutCirc`](https://easings.net/#easeInOutCirc).
 
-# Ping-pong values
+# Pingpong values
 
-Timers can have a ping-pong type, which when set inverts the value every time the timer completes (generally used when a timer is set to repeat). This is useful for symmetrical animations, etc, where you want something to move forward and then back. When a ping-pong type is set, it applies to both `timer_get_ease` and `timer_get_raw`, but both functions have an optional argument to bypass it and give you the original value.
+Timers can have a pingpong type, which when set inverts the value every time the timer completes (generally used when a timer is set to repeat). This is useful for symmetrical animations, etc, where you want something to move forward and then back. When a ping-pong type is set, it applies to both `timer_get_ease` and `timer_get_raw`, but both functions have an optional argument to bypass it and give you the original value.
 
 ### Create event
 
