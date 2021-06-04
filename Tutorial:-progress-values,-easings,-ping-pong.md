@@ -3,7 +3,6 @@
 By using `timer_get_raw`, you can get the progress of a timer as a value from 0 - 1 (normalized). 
 
 ### Create event
-
     myTimer = timer_create(1000); // Sets the timer to 1000 milliseconds.
 
 ### Draw event
