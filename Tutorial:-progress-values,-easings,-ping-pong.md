@@ -1,5 +1,7 @@
 # Progress values
 
+## Raw (normalized) progress values
+
 By using `timer_get_raw`, you can get the progress of a timer as a value from 0 - 1 (normalized). 
 
 ### Create event
@@ -12,7 +14,7 @@ By using `timer_get_raw`, you can get the progress of a timer as a value from 0 
 
 This will cover the screen with a red rectangle every 1000 milliseconds (1 second), sweeping from the left to the right side, by changing its width as a proportion of the room's width.
 
-# Easing functions
+## Eased values
 
 Linear motion tends to look unnatural. By setting an easing function and using `timer_get_ease` instead of `timer_get_raw`, you can get the progress of a timer as a value along an easing function. To see how these work, check out [easings.net](easings.net), or compile the example project, which randomly chooses a new easing function every time the timer is completed.
 
@@ -30,7 +32,7 @@ Linear motion tends to look unnatural. By setting an easing function and using `
 
 This will cover half the screen with a red rectangle (using the raw value of the timer) , and half the screen with a blue rectangle (using the ease value of the timer) using the easing function [`easeInOutCirc`](https://easings.net/#easeInOutCirc) every 1000 milliseconds (1 second).
 
-# Pingpong values
+## Values with pingpong applied
 
 Timers can have a pingpong type, which when set inverts the value every time the timer completes (generally used when a timer is set to repeat). This is useful for symmetrical animations, etc, where you want something to move forward and then back. 
 
