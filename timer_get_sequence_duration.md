@@ -6,4 +6,4 @@
 |-------- |----    |----   |-------|
 |0        | map    |timer  | The timer to check.       |
 
-Returns the total duration of the timer sequence in the timer's units. For example, if you made a timer with `timer_create([500,1000]`, this function would return `1500`.
+Returns the total duration of the timer sequence in the timer's units. For example, if you made a timer with `timer_create([500,1000])`, this function would return `1500`.
