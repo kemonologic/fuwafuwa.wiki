@@ -11,7 +11,9 @@ fuwafuwa was made for GMS 2.2.5, but works in 2.3.0 as well. If you run into pro
 ## Tutorials
 
 [Tutorial: Basic use](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-basic-use)
+
 [Tutorial: Repeat & timer sequences](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-repeat-&-timer-sequences)
+
 [Tutorial: Progress values (raw, eased, pingpong)](https://github.com/kemonologic/fuwafuwa/wiki/Tutorial:-progress-values-(raw,-eased,-pingpong))
 
 ***
