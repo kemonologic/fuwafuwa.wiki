@@ -9,4 +9,4 @@
 
 Returns the duration of the node at position `nodePos` in the timer sequence in the timer's units, or `_FUWA_EXIT_FAILURE` if the position is invalid.  
 
-For example, if you made a timer with `timer_create([500,1000])`, `nodePos` set to 0 would return `500`, and `nodePos` set to `1` would return `1000`. 
+For example, if you made a timer with `timer_create([500,1000])`, `nodePos` set to `0` would return `500`, and `nodePos` set to `1` would return `1000`. 
