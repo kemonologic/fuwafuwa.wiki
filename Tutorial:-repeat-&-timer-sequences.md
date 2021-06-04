@@ -1,3 +1,5 @@
+# _Difference and Repetition_
+
 ## Repeating timers
 
 Timers can be set to repeat, meaning that they will still return `timer_check` when completed, but also automatically restart themselves.
