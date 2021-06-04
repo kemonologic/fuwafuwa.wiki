@@ -15,7 +15,7 @@ This will cover the screen with a red rectangle, sweeping from the left to the r
 
 # Easing functions
 
-Linear motion tends to look unnatural. By setting an easing function and using `timer_get_ease` instead of `timer_get_raw`, you can get the progress of a timer as a value along an easing function. To see how these work, check out [easings.net](easings.net), or check out the example project, which randomly chooses a new easing function every time the timer is completed.
+Linear motion tends to look unnatural. By setting an easing function and using `timer_get_ease` instead of `timer_get_raw`, you can get the progress of a timer as a value along an easing function. To see how these work, check out [easings.net](easings.net), or compile the example project, which randomly chooses a new easing function every time the timer is completed.
 
 ### Create event
 
