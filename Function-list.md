@@ -67,9 +67,9 @@
 
 ## Active/auto-destroy
 
-* ```timer_get_active(timer)```
-* ```timer_get_autodestroy(timer)```
-* ```timer_set_autodestroy(timer, isAutoDestroy)```
+* [```timer_get_active(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_active)
+* [```timer_get_autodestroy(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_autodestroy)
+* [```timer_set_autodestroy(timer, autoDestroy)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_autodestroy)
 
 ## Scripts
 
