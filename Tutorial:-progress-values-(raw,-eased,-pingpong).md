@@ -40,7 +40,7 @@ When a ping-pong type is set, it applies to both `timer_get_ease` and `timer_get
 
 ### Create event
     myTimer = timer_create(1000); // Sets the timer to 1000 milliseconds.
-    timer_set_ease_type(testTimer, easetype.easeInOutCirc);
+    timer_set_ease_type(myTimer, easetype.easeInOutCirc);
     timer_set_repeat(myTimer, true);
     timer_set_pingpong(myTimer, pingpongtype.invertOnOdd);
 
