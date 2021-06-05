@@ -6,7 +6,7 @@
 |-------- |----    |----   |-------|
 |0        | real/arr   |time  | How long to set the timer for.       |
 |1        | enum*   |unit  | The unit to use for the timer (default: `time.ms`)       |
-|1        | bool*   |autoDestroy  | Whether to automatically destroy the timer. (default: `false`)       |
+|2        | bool*   |autoDestroy  | Whether to automatically destroy the timer. (default: `true`)       |
 
 Sets a timer and returns a reference to it which will be used for all other functions.
 
@@ -43,5 +43,4 @@ A note on terminology: "framelocked" means that a unit is based on game time (FP
 
 `autoDestroy` will set the timer to be automatically destroyed once the instance that created the timer is destroyed. 
 
-This is especially useful for cases in which you have a variable or large number of timers to set., but it is _slightly_ faster to manually destroy timers with [`timer_destroy`](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy) instead. Also, once an instance has created at least one `autoDestroy` timer, additional `autoDestroy` timers have no performance penalty, so feel free to set as many as you'd like.
-
+This is especially useful for cases in which you have a variable or large number of timers to set, and was added to maintain ease-of-use parity with alarms. As an alternative, you can manually destroy timers with [`timer_destroy`](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy) if desired.
