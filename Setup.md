@@ -5,7 +5,5 @@
 2. Add ```fuwa_init()``` to your controller's Create Event
 3. Add ```fuwa_cleanup()``` to your controller's Destroy or Clean Up event
 4. Add ```fuwa_run()``` to your controller's Begin Step event.
-5. _(optional)_ In ```_fuwa_config()```, the following settings are available:
-    * ```_FUWA_OPTIONS_FRAMERATE``` will automatically determine your framerate using ```game_get_speed()```, which will be used for all unit conversions. If you'd like to override this, set your game's framerate here.
-    * ```_FUWA_OPTIONS_TIMER_CLEAN_INTERVAL``` controls how often (in frames) deactivated timers are scanned and cleaned up
+5. _(optional, not necessary for most users)_ Customize [```_fuwa_config()```](https://github.com/kemonologic/fuwafuwa/wiki/_fuwa_config) if desired.
 6. Start setting some timers!!!
