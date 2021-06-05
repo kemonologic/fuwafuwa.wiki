@@ -5,7 +5,7 @@
 |Argument |Type    |Name   |Desc   |
 |-------- |----    |----   |-------|
 |0        | map    |timer  | The timer to check.       |
-|0        | real*   |nodePos  | The node in the timer sequence to check. (default: current node)       |
+|1        | real*   |nodePos  | The node in the timer sequence to check. (default: current node)       |
 
 Returns whether or not the timer has completed or not. Timers set to repeat will also return `true` on the frame they complete. 
 
