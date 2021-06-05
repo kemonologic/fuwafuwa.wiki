@@ -1,5 +1,6 @@
 ## Setup instructions:
 
+0. Import the latest .yymp file in Releases (Tools -> Import Local Package, click Add All, then Import)
 1. Choose a controller (this can be a new one or one of your own, but it must always exist/be persistent!)
 2. Add ```fuwa_init()``` to your controller's Create Event
 3. Add ```fuwa_cleanup()``` to your controller's Destroy or Clean Up event
