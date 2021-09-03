@@ -1,4 +1,4 @@
-```timer_append(timer, time1, time2, [...])```
+```timer_append(timer, time1, [time2, ...])```
 
 **Returns:** (none)
 
