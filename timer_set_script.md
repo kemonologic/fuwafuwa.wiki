@@ -1,4 +1,4 @@
-`timer_set_script(timer)`
+`timer_set_script(timer, executeScript, scopeInstance)`
 
 **Returns:**  (none)
 
