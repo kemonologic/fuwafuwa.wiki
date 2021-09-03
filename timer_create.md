@@ -4,7 +4,7 @@
 
 |Argument |Type    |Name   |Desc   |
 |-------- |----    |----   |-------|
-|0        | real/arr   |time  | How long to set the timer for.       |
+|0        | real/array   |time  | How long to set the timer for.       |
 |1        | enum*   |unit  | The unit to use for the timer (default: `time.ms`)       |
 |2        | bool*   |autoDestroy  | Whether to automatically destroy the timer. (default: `true`)       |
 
