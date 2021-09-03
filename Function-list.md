@@ -75,7 +75,7 @@
 ## Scripts
 
 * [```timer_get_script(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_script)
-* [```timer_set_script(timer, script, argumentArray, [scopeInstance])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_script)
+* [```timer_set_script(timer, executeScript, argumentArray, [scopeInstance])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_set_script)
 
 
 ***
