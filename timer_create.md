@@ -6,7 +6,7 @@
 |-------- |----    |----   |-------|
 |0        | real/array   |time  | How long to set the timer for.       |
 |1        | enum*   |unit  | The unit to use for the timer (default: `time.ms`)       |
-|2        | bool*   |autoDestroy  | Whether to automatically destroy the timer. (default: `true`)       |
+|2        | bool*   |autoDestroy  | Whether to automatically destroy the timer (default: `true`)       |
 
 Sets a timer and returns a reference to it which will be used for all other functions.
 
