@@ -18,6 +18,7 @@
 * [```timer_pause(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_pause)
 * [```timer_unpause(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_unpause)
 * [```timer_get_paused(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_paused)
+* [```timer_append(timer, time1, [time2, ...])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_append)
 
 ## Progress information
 
