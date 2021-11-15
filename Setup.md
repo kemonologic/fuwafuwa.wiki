@@ -1,4 +1,4 @@
-## Setup instructions:
+## Setup instructions
 
 0. Import the [latest .yymp file in Releases](https://github.com/kemonologic/fuwafuwa/releases) (Tools -> Import Local Package, click Add All, then Import)
 1. Choose a controller (this can be a new one or one of your own, but it must always exist/be persistent!)
