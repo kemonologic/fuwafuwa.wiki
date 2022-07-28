@@ -4,7 +4,7 @@ fuwafuwa was made for GMS 2.2.5, but works in 2.3.0+ as well. If you run into pr
 
 ## [Setup instructions](https://github.com/kemonologic/fuwafuwa/wiki/setup)
 ## [Function list](https://github.com/kemonologic/fuwafuwa/wiki/Function-list)
-## [1.1.x to 1.2.0 project upgrade guide](https://github.com/kemonologic/fuwafuwa/wiki/Migration-guide:-1.1.x-to-1.2.0)
+## [Guide to migrating projects from 1.1.x to 1.2.0](https://github.com/kemonologic/fuwafuwa/wiki/Migration-guide:-1.1.x-to-1.2.0)
 
 ***
 
