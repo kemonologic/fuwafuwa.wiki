@@ -4,6 +4,7 @@ All previous code should work as-is due to some extra checks & a compatibility s
 
 - Replace `timer_unpause` with `timer_resume`
 - Replace `timer_create_paused` with `timer_create_stopped`
+- Replace `timer_get_paused` with `timer_get_halted`
 - (Optional but recommended) If you are using the `scriptScope` argument in `timer_set_script`, it's suggested that you add `fuwaevent.onComplete` as the argument immediately before it to avoid ambiguity
    - Before: `timer_set_script(myTimer,myScript,[myArguments],myInstance);`
    - After: `timer_set_script(myTimer,myScript,[myArguments],fuwaevent.onComplete,myInstance);`
