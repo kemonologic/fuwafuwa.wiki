@@ -8,7 +8,7 @@
 ## Basic use
 
 * [```timer_create(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create)
-* [```timer_create_paused(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create_paused)
+* [```timer_create_stopped(time, [unit], [autoDestroy])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_create_stopped)
 * [```timer_destroy(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_destroy)
 * [```timer_check(timer, [nodePos])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_check)
 
@@ -16,7 +16,7 @@
 
 * [```timer_restart(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_restart)
 * [```timer_pause(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_pause)
-* [```timer_unpause(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_unpause)
+* [```timer_resume(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_resume)
 * [```timer_get_paused(timer)```](https://github.com/kemonologic/fuwafuwa/wiki/timer_get_paused)
 * [```timer_append(timer, time1, [time2, ...])```](https://github.com/kemonologic/fuwafuwa/wiki/timer_append)
 
